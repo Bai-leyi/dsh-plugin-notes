@@ -79,6 +79,10 @@ https://bai-leyi.github.io/dsh-plugin-notes/index.json
 - 修改 `client.js` 后经 Client HMR 生效；修改 `index.js` 需重载插件（对插件行 `set_plugin` 设 `enabled: true`）或重启。
 - 参考 `dsh-doc` 技能的 `references/`（`host-plugin.md`、`ui-plugin.md`、`configuration.md`、`practices.md`、`plugin-development.md`）。
 
+## 结语
+- 期待各位的使用。
+- 多多支持
+
 ## 许可
 
 [MIT](./LICENSE)
