@@ -1,8 +1,8 @@
 {
   "format": 1,
   "title": {
-    "en": "lyihan666-ctrl DSH plugins",
-    "zh": "lyihan666-ctrl 的 DSH 插件"
+    "en": "Bai-leyi DSH plugins",
+    "zh": "Bai-leyi 的 DSH 插件"
   },
   "plugins": [
     {
@@ -16,10 +16,10 @@
         "zh": "为每个已安装的插件添加一条私人备注。"
       },
       "icon": "icons/icon.svg",
-      "author": "lyihan666-ctrl",
-      "homepage": "https://github.com/lyihan666-ctrl/dsh-plugin-notes#readme",
+      "author": "Bai-leyi",
+      "homepage": "https://github.com/Bai-leyi/dsh-plugin-notes#readme",
       "repository": {
-        "url": "https://github.com/lyihan666-ctrl/dsh-plugin-notes"
+        "url": "https://github.com/Bai-leyi/dsh-plugin-notes"
       },
       "versions": [
         {
@@ -27,7 +27,7 @@
           "publishTimestamp": 1797578367,
           "source": {
             "type": "git",
-            "url": "https://github.com/lyihan666-ctrl/dsh-plugin-notes",
+            "url": "https://github.com/Bai-leyi/dsh-plugin-notes",
             "commit": "9aff981ff0b5dfb3551c4466e1bbefb2c0088ca9"
           },
           "engines": {

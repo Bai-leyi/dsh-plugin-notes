@@ -5,14 +5,14 @@
   "type": "module",
   "description": "Installed plugin notes manager: attach a private memo to every installed plugin.",
   "license": "MIT",
-  "author": "lyihan666-ctrl",
-  "homepage": "https://github.com/lyihan666-ctrl/dsh-plugin-notes#readme",
+  "author": "Bai-leyi",
+  "homepage": "https://github.com/Bai-leyi/dsh-plugin-notes#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/lyihan666-ctrl/dsh-plugin-notes.git"
+    "url": "https://github.com/Bai-leyi/dsh-plugin-notes.git"
   },
   "bugs": {
-    "url": "https://github.com/lyihan666-ctrl/dsh-plugin-notes/issues"
+    "url": "https://github.com/Bai-leyi/dsh-plugin-notes/issues"
   },
   "keywords": [
     "dsh",

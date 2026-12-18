@@ -4,7 +4,7 @@
 
 > 最低要求：DeepSeek Harness `0.3.0-rc.4`（`engines.dsh: ^0.3.0-rc.4`）。
 >
-> GitHub 仓库：<https://github.com/lyihan666-ctrl/dsh-plugin-notes> · 反馈与问题：[Issues](https://github.com/lyihan666-ctrl/dsh-plugin-notes/issues)
+> GitHub 仓库：<https://github.com/Bai-leyi/dsh-plugin-notes> · 反馈与问题：[Issues](https://github.com/Bai-leyi/dsh-plugin-notes/issues)
 
 ## 功能
 
@@ -24,13 +24,13 @@
 ### 方式二：Git 仓库
 
 ```powershell
-git clone https://github.com/lyihan666-ctrl/dsh-plugin-notes.git
+git clone https://github.com/Bai-leyi/dsh-plugin-notes.git
 ```
 
 克隆后按方式一安装该目录；或直接让插件管理器从 Git 安装（`plugin_manager` 的 `install_bundle`，`spec` 传）：
 
 ```
-git+https://github.com/lyihan666-ctrl/dsh-plugin-notes.git#<commit>
+git+https://github.com/Bai-leyi/dsh-plugin-notes.git#<commit>
 ```
 
 ### 方式三：通过 DSH 自定义插件索引「发现」
@@ -38,10 +38,10 @@ git+https://github.com/lyihan666-ctrl/dsh-plugin-notes.git#<commit>
 在「设置 → 插件 → 实验性插件 → 自定义插件索引」打开后，切到「发现」标签页并**添加索引源**：
 
 ```
-https://lyihan666-ctrl.github.io/dsh-plugin-notes/index.json
+https://Bai-leyi.github.io/dsh-plugin-notes/index.json
 ```
 
-（索引托管在仓库的 `docs/` 目录，经 GitHub Pages 发布。若 Pages 暂不可用，可用原始文件地址：`https://raw.githubusercontent.com/lyihan666-ctrl/dsh-plugin-notes/main/docs/index.json`。）
+（索引托管在仓库的 `docs/` 目录，经 GitHub Pages 发布。若 Pages 暂不可用，可用原始文件地址：`https://raw.githubusercontent.com/Bai-leyi/dsh-plugin-notes/main/docs/index.json`。）
 
 ## 使用
 
