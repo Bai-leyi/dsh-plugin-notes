@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin Notes",
+    "description": "Attach a private memo to every installed plugin.",
+    "detail": "docs/DETAIL.md"
+  }
+}

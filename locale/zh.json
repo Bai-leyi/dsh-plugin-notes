@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "插件备注",
+    "description": "为每个已安装的插件添加一条私人备注。",
+    "detail": "docs/DETAIL.md"
+  }
+}

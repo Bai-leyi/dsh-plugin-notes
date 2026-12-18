@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-plugin-notes
+      name: '@local/dsh-plugin-notes'
