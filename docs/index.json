@@ -28,7 +28,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/Bai-leyi/dsh-plugin-notes",
-            "commit": "d9f6bc442c21162c8f61ac3163020f936da6ad44"
+            "commit": "d8b4bee3c2c237e6cb1758de0e00a75474e6051f"
           },
           "engines": {
             "dsh": "^0.3.0-rc.4"
