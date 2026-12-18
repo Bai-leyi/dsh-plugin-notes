@@ -38,7 +38,7 @@ git+https://github.com/Bai-leyi/dsh-plugin-notes.git#<commit>
 在「设置 → 插件 → 实验性插件 → 自定义插件索引」打开后，切到「发现」标签页并**添加索引源**：
 
 ```
-https://Bai-leyi.github.io/dsh-plugin-notes/index.json
+https://bai-leyi.github.io/dsh-plugin-notes/index.json
 ```
 
 （索引托管在仓库的 `docs/` 目录，经 GitHub Pages 发布。若 Pages 暂不可用，可用原始文件地址：`https://raw.githubusercontent.com/Bai-leyi/dsh-plugin-notes/main/docs/index.json`。）
